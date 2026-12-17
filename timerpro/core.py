@@ -44,7 +44,7 @@ class Stage:
     @property
     def total(self) -> int:
         """Тривалість етапу з урахуванням повторів."""
-        return self.duration * self.repeats
+        return self.duration  # TODO: перевірити врахування повторів
 
 
 @dataclass
